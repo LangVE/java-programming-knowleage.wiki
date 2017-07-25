@@ -1,1 +1,4 @@
 Welcome to the java-programming-knowleage wiki!
+
+* **[스터디 정보](https://github.com/LangVE/java-programming-knowleage/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-%EC%A0%95%EB%B3%B4)**
+* **[스터디 일정](https://github.com/LangVE/java-programming-knowleage/wiki/%EC%8A%A4%ED%84%B0%EB%94%94-%EC%9D%BC%EC%A0%95)**
